@@ -13,7 +13,7 @@ dependencies = [
     "lite-bootstrap[fastapi-all]",
     "modern-di>=4.3.0,<5",
     "modern-di-fastapi>=4,<5",
-    "advanced-alchemy==1.13.0b4",
+    "advanced-alchemy>=1.13.0b4",
     "pydantic-settings",
     "granian[uvloop]",
     # database
@@ -23,7 +23,7 @@ dependencies = [
     "asyncpg",
     "db-retry>=0.9.1",
     # tracing
-    "opentelemetry-instrumentation-sqlalchemy==0.67b1",
+    "opentelemetry-instrumentation-sqlalchemy>=0.67b1",
 ]
 
 [dependency-groups]

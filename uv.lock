@@ -318,7 +318,7 @@ lint = [
 
 [package.metadata]
 requires-dist = [
-    { name = "advanced-alchemy", specifier = "==1.13.0b4" },
+    { name = "advanced-alchemy", specifier = ">=1.13.0b4" },
     { name = "alembic" },
     { name = "asyncpg" },
     { name = "db-retry", specifier = ">=0.9.1" },
@@ -327,7 +327,7 @@ requires-dist = [
     { name = "lite-bootstrap", extras = ["fastapi-all"] },
     { name = "modern-di", specifier = ">=4.3.0,<5" },
     { name = "modern-di-fastapi", specifier = ">=4,<5" },
-    { name = "opentelemetry-instrumentation-sqlalchemy", specifier = "==0.67b1" },
+    { name = "opentelemetry-instrumentation-sqlalchemy", specifier = ">=0.67b1" },
     { name = "psycopg" },
     { name = "pydantic-settings" },
     { name = "sqlalchemy", extras = ["asyncio"] },
