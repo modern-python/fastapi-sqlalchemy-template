@@ -8,7 +8,7 @@ resolution-markers = [
 
 [[package]]
 name = "advanced-alchemy"
-version = "1.13.0b4"
+version = "1.13.0b5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "alembic" },
@@ -16,9 +16,9 @@ dependencies = [
     { name = "sqlalchemy" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a3/5e/2796f0412c49467aaae72a31be356796a9d7332ffef78c1855b204c61262/advanced_alchemy-1.13.0b4.tar.gz", hash = "sha256:6e678072e32cdd2668bb677db05583eb0d6ee498876f35b4efe8cdf779756551", size = 2229805, upload-time = "2026-11-25T18:41:54.492Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c8/6c/46d2cdb31c9d0f26d6099fae995e2b4c6a8911321759301ea29664659f11/advanced_alchemy-1.13.0b5.tar.gz", hash = "sha256:ef978234bcd3b4f42ac122d441fded484fd95c0852f7e33530b9fd1d3e581cfe", size = 2279825, upload-time = "2026-12-07T02:05:29.909Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/df/ea/0ba21cd39401de06bcca4917a9ce09a2fa24dc696a97f303f8486c4894ab/advanced_alchemy-1.13.0b4-py3-none-any.whl", hash = "sha256:264cc5845b1bb48c951125195bd9382b9f9e085a3c23f77bf7189e0edbf8905b", size = 447760, upload-time = "2026-11-25T18:41:52.196Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/1d/1b6a36bdc2a48b9d196eeb790b14eed287cc0e7034fec23409a78a413b99/advanced_alchemy-1.13.0b5-py3-none-any.whl", hash = "sha256:ae5a0da8ce0698a7aa1375838dcbb479d96c3560e09da26f429dc59211bcbb4f", size = 464178, upload-time = "2026-12-07T02:05:28.242Z" },
 ]
 
 [[package]]
@@ -318,7 +318,7 @@ lint = [
 
 [package.metadata]
 requires-dist = [
-    { name = "advanced-alchemy", specifier = ">=1.13.0b4" },
+    { name = "advanced-alchemy", specifier = ">=1.13.0b5" },
     { name = "alembic" },
     { name = "asyncpg" },
     { name = "db-retry", specifier = ">=0.9.1" },
