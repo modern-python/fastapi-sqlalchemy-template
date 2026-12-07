@@ -4,7 +4,7 @@ from typing import TYPE_CHECKING
 
 import sqlalchemy as sa
 from advanced_alchemy.exceptions import NotFoundError, wrap_sqlalchemy_exception
-from advanced_alchemy.filters import LimitOffset
+from advanced_alchemy.filters import LimitOffsetFilter
 from advanced_alchemy.repository import DEFAULT_ERROR_MESSAGE_TEMPLATES, SQLAlchemyAsyncRepository
 from advanced_alchemy.service import SQLAlchemyAsyncRepositoryService
 from sqlalchemy import orm
@@ -26,7 +26,7 @@ class DecksRepository(SQLAlchemyAsyncRepositoryService[models.Deck]):
     async def list_decks(self, *, after: int | None, limit: int) -> Sequence[models.Deck]:
         return await self.get_many(
             *([] if after is None else [models.Deck.id > after]),
-            LimitOffset(limit=limit + 1, offset=0),
+            LimitOffsetFilter(limit=limit + 1, offset=0),
             order_by=models.Deck.id.asc(),
         )
 
@@ -65,7 +65,7 @@ class CardsRepository(SQLAlchemyAsyncRepositoryService[models.Card]):
         return await self.get_many(
             models.Card.deck_id == deck_id,
             *([] if after is None else [models.Card.id > after]),
-            LimitOffset(limit=limit + 1, offset=0),
+            LimitOffsetFilter(limit=limit + 1, offset=0),
             order_by=models.Card.id.asc(),
         )
 
