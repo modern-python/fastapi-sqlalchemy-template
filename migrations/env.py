@@ -2,6 +2,7 @@ from logging.config import fileConfig
 
 from alembic import context
 from sqlalchemy import URL, create_engine
+from sqlalchemy.pool import NullPool
 
 from app.models import METADATA
 from app.settings import settings
@@ -53,7 +54,7 @@ def run_migrations_online() -> None:
     In this scenario we need to create an Engine and associate a
     connection with the context.
     """
-    connectable = create_engine(get_dsn())
+    connectable = create_engine(get_dsn(), poolclass=NullPool)
 
     with connectable.connect() as connection:
         context.configure(connection=connection, target_metadata=target_metadata)
