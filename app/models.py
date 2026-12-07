@@ -17,7 +17,7 @@ class Deck(BigIntAuditBase):
     idempotency_key: orm.Mapped[uuid.UUID] = orm.mapped_column(sa.Uuid, nullable=False)
     name: orm.Mapped[str] = orm.mapped_column(sa.String, nullable=False)
     description: orm.Mapped[str | None] = orm.mapped_column(sa.String, nullable=True)
-    cards: orm.Mapped[list[Card]] = orm.relationship("Card", lazy="noload", uselist=True, order_by="Card.id")
+    cards: orm.Mapped[list[Card]] = orm.relationship("Card", lazy="raise", uselist=True, order_by="Card.id")
 
 
 class Card(BigIntAuditBase):
