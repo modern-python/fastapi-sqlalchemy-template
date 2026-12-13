@@ -26,6 +26,10 @@ Dockerized FastAPI, SQLAlchemy 2 and PostgreSQL app template with DI.
 
 Authentication is intentionally omitted: pick the scheme that fits your project and add it as a FastAPI dependency.
 
+<p align="center">
+  <img src="docs/assets/fastapi-sqlalchemy-template-sticker.png" alt="fastapi-sqlalchemy-template sticker" width="240">
+</p>
+
 ## After `git clone` run
 ```bash
 just --list
