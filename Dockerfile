@@ -1,4 +1,4 @@
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 # libpq for psycopg, used by Alembic
 RUN apt update \
