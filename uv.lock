@@ -324,7 +324,7 @@ requires-dist = [
     { name = "db-retry", specifier = ">=0.9.1" },
     { name = "fastapi", specifier = ">=0.76" },
     { name = "granian", extras = ["uvloop"] },
-    { name = "lite-bootstrap", extras = ["fastapi-all"] },
+    { name = "lite-bootstrap", extras = ["fastapi-all"], specifier = ">=2.1.0" },
     { name = "modern-di", specifier = ">=4.3.0,<5" },
     { name = "modern-di-fastapi", specifier = ">=4,<5" },
     { name = "opentelemetry-instrumentation-sqlalchemy", specifier = ">=0.67b1" },
@@ -552,14 +552,14 @@ wheels = [
 
 [[package]]
 name = "lite-bootstrap"
-version = "1.13.0"
+version = "2.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/33/71/645aaf63a35ef09615c03d22958ebe7244bbc5349a5e3d3c2e13886def7a/lite_bootstrap-1.13.0.tar.gz", hash = "sha256:ec5e0897fa1855f4911d0b61467b2da954500d3a8ee977eb7e71bc006090d921", size = 1843890, upload-time = "2026-10-16T11:07:05.788Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8e/24/426bb2cf53fe7b4542e1bfbb6eaa489a2618150f9054ff541ec2c37acd8c/lite_bootstrap-2.1.0.tar.gz", hash = "sha256:b56b584c4f251b6b0c3b0810130b4263311310ba7167869e26c5ae79b9e2dc6b", size = 1853509, upload-time = "2026-12-17T17:54:21.817Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ab/8e/1a53f12b0a18a55c98cb54cefef7e1520eadb26ee0261ce6295a8041546a/lite_bootstrap-1.13.0-py3-none-any.whl", hash = "sha256:36ae7d76fed4d5c0b782e199367ab47e4d22ff2d87a578fa84112a9ded89fa22", size = 1853736, upload-time = "2026-10-16T11:07:03.922Z" },
+    { url = "https://files.pythonhosted.org/packages/4c/44/d2ad10dc15b54ecadcf76cab359a23f86a551ad0dbbca65245a3f7569513/lite_bootstrap-2.1.0-py3-none-any.whl", hash = "sha256:5d18983864423d63dcfcdce02a45498d41338e479c73056458076d4ce364887b", size = 1865971, upload-time = "2026-12-17T17:54:20.422Z" },
 ]
 
 [package.optional-dependencies]

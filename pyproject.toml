@@ -10,7 +10,7 @@ authors = [
 license = "MIT"
 dependencies = [
     "fastapi>=0.76",
-    "lite-bootstrap[fastapi-all]",
+    "lite-bootstrap[fastapi-all]>=2.1.0",
     "modern-di>=4.3.0,<5",
     "modern-di-fastapi>=4,<5",
     "advanced-alchemy>=1.13.0b5",
