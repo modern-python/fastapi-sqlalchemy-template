@@ -1,4 +1,4 @@
-import datetime
+import datetime as dt
 import uuid
 from typing import TYPE_CHECKING
 
@@ -223,7 +223,7 @@ async def test_put_decks_sends_one_statement(client: AsyncClient, statements: li
 
 
 async def test_put_decks_moves_updated_at(client: AsyncClient, db_session: AsyncSession) -> None:
-    long_ago = datetime.datetime(2000, 1, 1, tzinfo=datetime.UTC)
+    long_ago = dt.datetime(2000, 1, 1, tzinfo=dt.UTC)
     deck = await factories.DeckModelFactory.create_async(updated_at=long_ago)
 
     response = await client.put(f"/api/decks/{deck.id}/", json={"name": "renamed", "description": None})

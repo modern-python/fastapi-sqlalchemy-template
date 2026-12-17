@@ -1,4 +1,4 @@
-import datetime
+import datetime as dt
 from typing import TYPE_CHECKING
 
 import pytest
@@ -153,7 +153,7 @@ async def test_update_cards_sends_one_statement(client: AsyncClient, statements:
 
 
 async def test_update_cards_moves_updated_at(client: AsyncClient, db_session: AsyncSession) -> None:
-    long_ago = datetime.datetime(2000, 1, 1, tzinfo=datetime.UTC)
+    long_ago = dt.datetime(2000, 1, 1, tzinfo=dt.UTC)
     deck = await factories.DeckModelFactory.create_async()
     card = await factories.CardModelFactory.create_async(deck_id=deck.id, updated_at=long_ago)
 
