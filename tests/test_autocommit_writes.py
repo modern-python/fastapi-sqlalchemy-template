@@ -16,7 +16,7 @@ if typing.TYPE_CHECKING:
 
 
 @contextlib.contextmanager
-def record_in_transaction(engine: AsyncEngine) -> typing.Iterator[list[bool]]:
+def record_in_transaction(engine: AsyncEngine) -> typing.Generator[list[bool]]:
     in_transaction: typing.Final[list[bool]] = []
 
     def record(connection: sa.Connection, *_: object) -> None:
