@@ -28,7 +28,6 @@ class Settings(pydantic_settings.BaseSettings):
 
     opentelemetry_endpoint: str = ""
     sentry_dsn: str = ""
-    logging_buffer_capacity: int = 0
     swagger_offline_docs: bool = True
 
     cors_allowed_origins: list[str] = ["http://localhost:5173"]
@@ -55,7 +54,6 @@ class Settings(pydantic_settings.BaseSettings):
             cors_allowed_headers=self.cors_allowed_headers,
             cors_exposed_headers=self.cors_exposed_headers,
             logging_log_level=log_levels_map[self.log_level],
-            logging_buffer_capacity=self.logging_buffer_capacity,
             swagger_offline_docs=self.swagger_offline_docs,
         )
 
